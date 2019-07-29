@@ -6,7 +6,7 @@ This page aims at being a single source of reference for all the data associated
 
 ## Terminology
 ### Color Definitions
-Colors are defined as having a `ColorName` and a `ColorValue`. The `ColorName` is just a string with a common name, like "Red", or "Blue". The `ColorValue` is stored in the UE4 LinearColor format, containing 4 floats. These values are treated as being stored in the RGBa format where each float is represented as Red, Green, Blue, and alpha respectively. In reality, the colors are stored in an sRGB format and the "alpha channel" is used as an "absolute value" to determine if a color can be affected by a species' `ColorSetIntensityMultipliers`.
+Colors are defined as having a `ColorName` and a `ColorValue`. The `ColorName` is just a string with a common name, like "Red", or "Blue". The `ColorValue` is stored in the UE4 LinearColor format, containing 4 floats. These values are treated as being stored in the RGBa format where each float is represented as Red, Green, Blue, and alpha respectively. In reality, the colors are stored in an sRGB format and the "alpha channel" is currently unknown in it's use. _[needs verification]_
 
 Hard coded color definitions include the `Nude` color (reserved for index 0) with a value of `RGBa(0, 0, 0, 1)` and the `Undefined` color (reserved for any index that has no associated definition) with a value of `RGBa(1, 1, 1, 1)`.
 
@@ -55,9 +55,7 @@ The process for the color definitions array begins with assigning the `Nude` col
 
 _Through testing, we discovered that if a mod only has 4 color definitions, the resulting definitions array has valid colors 0-4._
 
-Once all of the `ColorDefinitions` have been added to the color array, the `MasterDyeList`'s color definitions are applied from an unknown source. Currently, it appears to only use either the highest priority mod or the `/Game/PrimalEarth/CoreBlueprints/COREMEDIA_PrimalGameData_BP` dye list. The `MasterDyeList` array of colors is always added at index 201 and appears to reserve the rest of the color array. For the Official dye list, this will add 26 dye color definitions and the rest of the indices will be set to the `Undefined` color. The colors added by the dye list **do not** increment the `num_of_color_defs`.
-
-Once this process is done, the `num_of_color_defs` value is capped at 255. This value is used create the range for mutation color possibilities.
+Once all of the `ColorDefinitions` have been added to the color array, the `MasterDyeList`'s color definitions are applied from an unknown source. Currently, it appears to only use either the highest priority mod or the `/Game/PrimalEarth/CoreBlueprints/COREMEDIA_PrimalGameData_BP` dye list. The `MasterDyeList` array of colors is always added at index 201 and appears to reserve the rest of the color array. For the Official dye list, this will add 26 dye color definitions and the rest of the indices will be set to the `Undefined` color. The colors added by the dye list **do not** increment the `num_of_color_defs`. `num_of_color_defs` does not appear to be capped in any way.
 
 ### Example Color Array
 There are numerous possibilities for mods and the order of mods that can significantly alter the color array, but this is an attempt to address the three most likely scenarios.
@@ -68,11 +66,9 @@ There are numerous possibilities for mods and the order of mods that can signifi
 * [151 - 200] - Official 50 colors (from generic mod)
 * [201 - 226] - Official 26 dye colors (reserved, as mentioned above)
 * [227 - 255] - `Undefined`(reserved, as mentioned above)
-* `num_of_color_defs` = 255
+* `num_of_color_defs` = 318
 
-As you can see, the total number of colors from the mod color arrays exceed 255 (318 to be exact), yet the color IDs are limited to 0-255. The `num_of_color_defs` is also restricted to the max array size. [needs verification]
-
-_A mutation could select any one of the color IDs (1-255) for the mutation color and thus makes the `Undefined` color most common in heavily modded servers_
+_A mutation could select any one of the color IDs (1-255) **as well as** (0-62) for the mutation color and thus makes the `Undefined` color most common in heavily modded servers_
 
 **Example 2)** For arguments sake, we will take just one mod with a `ColorDefinitions` array of just 4 colors, Purple, Teal, Orange, Yellow. The following represents the actual available color IDs:
 * [0] - `Nude`
@@ -89,7 +85,7 @@ While this is a very unlikely scenario for a modded server, it is used to show h
 
 **Example 1-2)** Assuming a server has been running using a similar configuration to Example 1 for any amount of time, creatures (wild, tamed, and bred) will have already have color IDs assigned to them. As mentioned before, these color IDs map directly to the color array and are mostly permanent. When the server switches to a mod loadout similar to Example 2, almost all creatures will have their colors replaced with the `Undefined` color as there would be almost no color entries in the color array.
 
-This is solely due to Ark saving color IDs as the index for this same array. There is no remapping of colors, no re-rolling of color indices, no changes to these indices under natural circumstances. The **only** known exception to this rule is if a species has the `Nude` color in all 6 regions (index 0). The game suspects something has broken and forces a random color ID for each region, potentially making a creature very colorful.
+This is solely due to Ark saving color IDs as the index for this same array. There is no remapping of colors, no re-rolling of color indices, no changes to these indices under natural circumstances. The **only** known exception to this rule is if a species has the `Nude` color in all 6 regions (color ID 0). The game suspects something has broken and forces a random color ID for each region based upon that species' color set. This reroll will not have a chance of rolling using the event colorset.
 
 **Example 3)** This is the most common setup for modded servers. If we assume 4 generic mods, you end up with the following color IDs:
 * [0] - `Nude`
