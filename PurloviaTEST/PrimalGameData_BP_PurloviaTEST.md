@@ -1,5 +1,5 @@
-# PrimalGameData_BP_PurloviaTEST
-### /Game/Mods/1821554891/PrimalGameData_BP_PurloviaTEST
+# PrimalGameData_BP_PurloviaTEST.uasset
+### /Game/Mods/1821554891/PrimalGameData_BP_PurloviaTEST.uasset
 
 ModTitle: PurloviaTEST\
 ModDescription: Test mod used for Purlovia
