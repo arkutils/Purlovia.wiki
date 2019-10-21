@@ -11,6 +11,8 @@ Stat Multipliers
       * CANLEVELUP_VALUES = (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
   * IW_VALUES = (0, 0, 0.06, 0, 0, 0, 0, 0, 0, 0, 0, 0)
   * TheMaxTorporIncreasePerBaseLevel
+  * MaxGainedPerLevelUpValueIsPercent[12]
+    * LevelUpValueIsPercent = (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
 * AmountMaxGainedPerLevelUpValueTamed[12]
   * if CanLevelUpValue
   * EXTRA_MULTS_VALUES = (1.35, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
