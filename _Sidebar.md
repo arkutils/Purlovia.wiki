@@ -1,6 +1,7 @@
 ### Wiki Files
 [Colors](https://github.com/arkutils/Purlovia/wiki/Colors)\
-[PurloviaTEST](https://github.com/arkutils/Purlovia/wiki/PurloviaTEST)
+[PurloviaTEST](https://github.com/arkutils/Purlovia/wiki/PurloviaTEST)\
+[Stat Calculation Properties](https://github.com/arkutils/Purlovia/wiki/Stat-Calculation-from-DevKit-Properties)
 
 ### Mod Files
 [PurloviaTEST.umap](https://github.com/arkutils/Purlovia/wiki/PurloviaTEST.umap)\
