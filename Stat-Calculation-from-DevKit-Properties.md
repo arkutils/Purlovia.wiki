@@ -1,3 +1,5 @@
+<b>B</b><sub>DCSC</sub><b> * (1 + Lw</b><sub>Dino</sub><b> * Iw</b><sub>DCSC</sub><b> * IwM</b><sub>Server</sub><b>) * TBHM</b><sub>DCSC</sub><b> * (1 + IB</b><sub>Dino</sub><b> * IBM</b><sub>DCSC</sub><b> * IBM</b><sub>Server</sub><b>) + Ta</b><sub>DCSC</sub><b> * TaM</b><sub>Server</sub><b>) * (1 + TE</b><sub>Dino</sub><b> * Tm</b><sub>DCSC</sub><b> * TmM</b><sub>Server</sub><b>) * (1 + Ld</b><sub>Dino</sub><b> * Id</b><sub>DCSC</sub><b> * IdM</b><sub>Server</sub><b>)</b>
+
 Stat Multipliers
 * if not DontUseValue
 * DontUseValue[12]
