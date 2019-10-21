@@ -33,3 +33,5 @@ Extra Calculation Multipliers
 * ExtraTamedBaseHealthMultiplier
 * TamedBaseHealthMultiplier
   * TBHM * ETBHM
+* DCSC.TamingIneffectivenessMultiplier = 1.0
+* DCSC.MaxTamingEffectivenessBaseLevelMultiplier = 0.5
