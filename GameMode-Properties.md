@@ -1,0 +1,20 @@
+# Default Settings
+* PerLevelStatsMultiplier_DinoTamed[0] = 0.20000000 (0x3E4CCCCD)
+* PerLevelStatsMultiplier_DinoTamed[8] = 0.17000000 (0x3E2E147B)
+* PerLevelStatsMultiplier_DinoTamed_Add[0] = 0.14000000 (0x3E0F5C29)
+* PerLevelStatsMultiplier_DinoTamed_Add[8] = 0.14000000 (0x3E0F5C29)
+* PerLevelStatsMultiplier_DinoTamed_Affinity[0] = 0.44000000 (0x3EE147AE)
+* PerLevelStatsMultiplier_DinoTamed_Affinity[8] = 0.44000000 (0x3EE147AE)
+
+# Singleplayer Settings
+* PerLevelStatsMultiplier_DinoTamed[0] *= 2.12500000 (0x40080000)
+* PerLevelStatsMultiplier_DinoTamed[8] *= 2.35294127 (0x40169697)
+* PerLevelStatsMultiplier_DinoTamed_Add[0] *= 3.57142854 (0x40649249)
+* PerLevelStatsMultiplier_DinoTamed_Add[8] *= 3.57142854 (0x40649249)
+* PerLevelStatsMultiplier_DinoTamed_Affinity[0] *= 2.27272725 (0x4011745D)
+* PerLevelStatsMultiplier_DinoTamed_Affinity[8] *= 2.27272725 (0x4011745D)
+* TamingSpeedMultiplier *= 2.50000000 (0x40200000)
+* MatingIntervalMultiplier *= 0.15000001 (0x3E19999A)
+* EggHatchSpeedMultiplier *= 9.00000000 (0x411100000)
+* BabyMatureSpeedMultiplier *= 35.00000000 (0x420C0000)
+* BabyCuddleIntervalMultiplier *= 0.17000000 (0x3E2E147B)
