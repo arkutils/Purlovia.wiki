@@ -50,3 +50,89 @@ Columns are:
  1) Torpor multiplier (applied to the item's torpor effect)
  1) Affinity multiplier (always 1)
  1) Affinity override (how much affinity is gained from the item)
+
+Calculate effects of all foods on a species:
+```py
+>>> ark.taming_food.debug.print_results_for_species(DODO_CHR, loader)
+/Game/PrimalEarth/Dinos/Dodo/Dodo_Character_BP.Dodo_Character_BP_C:  (needs 1901.25 affinity @ level 150)
+   food     aff    need  class
+-------  ------  ------  -----------------------
+10       100000       1  SuperTestMeat
+14.208      400       5  Kibble_Base_XSmall
+14.208      400       5  Kibble_Base_Small
+14.208      400       5  Kibble_Base_Medium
+14.208      400       5  Kibble_Base_Large
+14.208      400       5  Kibble_Base_XLarge
+14.208      400       5  Kibble_RockDrakeEgg
+14.208      400       5  Kibble_Base_Special
+14.208      400       5  Kibble_SauroEgg
+14.208      400       5  Kibble_TherizinoEgg
+14.208      400       5  Kibble_Allo
+14.208      400       5  Kibble_BoaEgg
+14.208      400       5  Kibble_Megalania
+14.208      400       5  Kibble_MoschopsEgg
+14.208      400       5  Kibble_CarnoEgg
+14.208      400       5  Kibble_DimetroEgg
+14.208      400       5  Kibble_DiploEgg
+14.208      400       5  Kibble_PachyRhinoEgg
+14.208      400       5  Kibble_Pela
+14.208      400       5  Kibble_SarcoEgg
+14.208      400       5  Kibble_TerrorbirdEgg
+14.208      400       5  Kibble_TroodonEgg
+14.208      400       5  Kibble_TurtleEgg
+14.208      400       5  Kibble_SpineyLizard
+14.208      400       5  Kibble_DimorphEgg
+14.208      400       5  Kibble_GalliEgg
+14.208      400       5  Kibble_PachyEgg
+14.208      400       5  Kibble_PegomastaxEgg
+14.208      400       5  Kibble_PteroEgg
+14.208      400       5  Kibble_RaptorEgg
+14.208      400       5  Kibble_TrikeEgg
+14.208      400       5  Kibble_Camelsaurus
+14.208      400       5  Kibble_Compy
+14.208      400       5  Kibble_DiloEgg
+14.208      400       5  Kibble_DodoEgg
+14.208      400       5  Kibble_KairukuEgg
+14.208      400       5  Kibble_LystroEgg
+14.208      400       5  Kibble_ParaEgg
+14.208      400       5  Kibble_Vulture
+13.32       400       5  Kibble_LanternBirdEgg
+13.32       400       5  Kibble_LanternLizardEgg
+13.32       400       5  Kibble_QuetzEgg
+13.32       400       5  Kibble_RexEgg
+13.32       400       5  Kibble_ArgentEgg
+13.32       400       5  Kibble_MegalosaurusEgg
+13.32       400       5  Kibble_SpinoEgg
+13.32       400       5  Kibble_TapejaraEgg
+13.32       400       5  Kibble_Mantis
+13.32       400       5  Kibble_AnkyloEgg
+13.32       400       5  Kibble_BaryonyxEgg
+13.32       400       5  Kibble_IguanodonEgg
+13.32       400       5  Kibble_KaproEgg
+13.32       400       5  Kibble_KentroEgg
+13.32       400       5  Kibble_ScorpionEgg
+13.32       400       5  Kibble_StegoEgg
+13.32       400       5  Kibble_ArchaEgg
+13.32       400       5  Kibble_IchthyornisEgg
+13.32       400       5  Kibble_OviraptorEgg
+13.32       400       5  Kibble_MicroraptorEgg
+ 8.88       400       5  Kibble_Base_Special_EX
+ 8.88       400       5  Kibble_Base_XLarge_EX
+ 8.88       400       5  Kibble_Base_Large_EX
+ 8.88       400       5  Kibble_Base_Medium_EX
+ 8.88       400       5  Kibble_Base_Small_EX
+ 8.88       400       5  Kibble_Base_XSmall_EX
+90           60      32  Kibble_SpiderEgg
+90           60      32  Kibble_Moth
+ 6           60      32  Kibble_Base
+40           40      48  Veggie_Base
+40           40      48  Veggie_Citronal
+40           40      48  Veggie_Longrass
+40           40      48  Veggie_Rockarrot
+40           40      48  Veggie_Savoroot
+20           30      64  Berry_Mejoberry
+13.3333      20      96  Berry_Amarberry
+13.3333      20      96  Berry_Azulberry
+13.3333      20      96  Berry_Tintoberry
+```
+...the current area of work is to take this list (which is much larger for some species) and turn it into a more useful list which could be presented to a user.
