@@ -13,7 +13,7 @@ Hard coded color definitions include the `Nude` color (reserved for index 0) wit
 ### Color Definition Array
 While unverified, it is currently assumed there is one array to store all color definitions for the game (for creatures and dyes). This array contains 256 Color Definitions. This array is populated at the startup of the server/map. It appears that the array is initialized with all 256 colors being undefined `RGBa(1, 1, 1, 1)`. The below list defines "Official" color indices and their corresponding colors:
 * [0]: Nude `RGBa(0, 0, 0, 1)`
-* [1 - 56]: [Official Dino Colors](https://ark.gamepedia.com/Color_IDs) `/Game/PrimalEarth/CoreBlueprints/PrimalGameData_BP`
+* [1 - 100]: [Official Dino Colors](https://ark.gamepedia.com/Color_IDs) `/Game/PrimalEarth/CoreBlueprints/PrimalGameData_BP`
 * [201 - 226]: Official Dyes `See Above`
 
 ### Species Color Sets
